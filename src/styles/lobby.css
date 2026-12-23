@@ -1,0 +1,86 @@
+#lobby {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: max(16px, env(safe-area-inset-top)) 16px max(16px, env(safe-area-inset-bottom));
+  background: #1b3d0f url("../assets/images/bgLoby.jpg") center / cover no-repeat;
+}
+
+.lobby__inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(8px, 2vh, 20px);
+  width: min(92vw, 460px);
+}
+
+.lobby__logo {
+  width: min(60vw, 300px);
+  aspect-ratio: 250 / 200;
+  background: url("../assets/images/logo.webp") center / contain no-repeat;
+}
+
+.lobby__menu {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(8px, 1.6vh, 14px);
+  width: 100%;
+}
+
+.lobby__row {
+  display: flex;
+  gap: clamp(8px, 2vw, 16px);
+}
+
+/* Buttons use their artwork as the background so they scale cleanly. */
+.btn {
+  border: 0;
+  padding: 0;
+  background-color: transparent;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.btn:active {
+  transform: scale(0.96);
+}
+
+@media (hover: hover) {
+  .btn:hover {
+    transform: scale(1.08);
+  }
+}
+
+.btn--play,
+.btn--multiplayer,
+.btn--shop {
+  width: min(72vw, 260px);
+  aspect-ratio: 4 / 1;
+}
+
+.btn--play {
+  background-image: url("../assets/images/play-btn.webp");
+}
+.btn--multiplayer {
+  background-image: url("../assets/images/multiplayer-btn.webp");
+}
+.btn--shop {
+  background-image: url("../assets/images/shop-btn.webp");
+}
+
+.btn--account,
+.btn--options {
+  width: min(40vw, 150px);
+  aspect-ratio: 3.5 / 1;
+}
+
+.btn--account {
+  background-image: url("../assets/images/accont-btn.webp");
+}
+.btn--options {
+  background-image: url("../assets/images/option-btn.webp");
+}

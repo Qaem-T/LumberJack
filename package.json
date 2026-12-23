@@ -1,0 +1,16 @@
+{
+  "name": "lumberjack",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Lumber Jack - a responsive arcade chopping game (rewritten).",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^7.0.0",
+    "vite-plugin-singlefile": "^2.0.0"
+  }
+}

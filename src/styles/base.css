@@ -1,0 +1,67 @@
+:root {
+  --color-text: #fff;
+  --c-button: #0e6b0e;
+  --c-gold: gold;
+
+  /* Logical design size of the play stage (see config.js). */
+  --stage-w: 480px;
+  --stage-h: 960px;
+
+  /* Sprite metrics, in design pixels. */
+  --trunk-w: 100px;
+  --trunk-h: 160px;
+  --branch-w: 150px;
+  --branch-h: 100px;
+  --jack-w: 100px;
+  --jack-h: 160px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+  background: #10170b;
+  color: var(--color-text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  font-weight: 700;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-user-select: none;
+  user-select: none;
+  overscroll-behavior: none;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+#app,
+.screen {
+  position: fixed;
+  inset: 0;
+}
+
+/* The fixed-size play stage, uniformly scaled and anchored to the ground
+   (bottom) so the tree always touches the floor on every device. */
+.stage {
+  position: relative;
+  flex: 0 0 auto;
+  width: var(--stage-w);
+  height: var(--stage-h);
+  transform: scale(var(--scale, 1));
+  transform-origin: bottom center;
+}
+
+/* Shared square token icon. */
+.icon-token {
+  display: inline-block;
+  width: 1.2em;
+  height: 1.2em;
+  vertical-align: middle;
+  background: url("../assets/images/T-token.png") center / contain no-repeat;
+}
